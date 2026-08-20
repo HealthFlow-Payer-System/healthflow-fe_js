@@ -1,4 +1,9 @@
-# openIMIS frontend assembly
+# HealthFlow frontend assembly
+
+
+> **HealthFlow Payer System — Egypt context**
+>
+> This repository is maintained under [HealthFlow Payer System](https://github.com/HealthFlow-Payer-System), an Egypt-focused health-insurance platform built on openIMIS foundations. Egypt-specific localization is applied at the assembly and module boundaries; consult the repository-specific configuration and deployment documentation for the capabilities enabled here.
 
 ## running
 
@@ -293,4 +298,4 @@ Conclusions:
 
 ### How to report another issues? 
 If you face another issues not described in that section you could use our [ticketing site](https://openimis.atlassian.net/servicedesk/customer/portal/1). 
-Here you can report any bugs/problems you faced during setting up openIMIS app. 
+Here you can report any bugs/problems you faced during setting up openIMIS app.
