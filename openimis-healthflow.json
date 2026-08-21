@@ -19,7 +19,7 @@
   "modules": [
     {
       "name": "CoreModule",
-      "npm": "@openimis/fe-core@file:../../repos/openimis-fe-core_js"
+      "npm": "@openimis/fe-core@https://github.com/HealthFlow-Payer-System/healthflow-fe-core_js#hf-main"
     },
     {
       "name": "IndividualModule",
@@ -35,15 +35,15 @@
     },
     {
       "name": "HomeModule",
-      "npm": "@openimis/fe-home@file:../../repos/openimis-fe-home_js"
+      "npm": "@openimis/fe-home@https://github.com/HealthFlow-Payer-System/healthflow-fe-home_js#develop"
     },
     {
       "name": "LocationModule",
-      "npm": "@openimis/fe-location@file:../../repos/openimis-fe-location_js"
+      "npm": "@openimis/fe-location@https://github.com/HealthFlow-Payer-System/healthflow-fe-location_js#develop"
     },
     {
       "name": "InsureeModule",
-      "npm": "@openimis/fe-insuree@file:../../repos/openimis-fe-insuree_js"
+      "npm": "@openimis/fe-insuree@https://github.com/HealthFlow-Payer-System/healthflow-fe-insuree_js#develop"
     },
     {
       "name": "MedicalModule",
@@ -75,7 +75,7 @@
     },
     {
       "name": "ClaimModule",
-      "npm": "@openimis/fe-claim@file:../../repos/openimis-fe-claim_js"
+      "npm": "@openimis/fe-claim@https://github.com/HealthFlow-Payer-System/healthflow-fe-claim_js#develop"
     },
     {
       "name": "ClaimBatchModule",
@@ -123,7 +123,7 @@
     },
     {
       "name": "LanguageFrModule",
-      "npm": "@openimis/fe-language_fr@file:../../repos/openimis-fe-language_fr_js"
+      "npm": "@openimis/fe-language_fr@https://github.com/HealthFlow-Payer-System/healthflow-fe-language_fr_js#develop"
     },
     {
       "name": "ClaimSamplingModule",
@@ -139,7 +139,7 @@
     },
     {
       "name": "LanguageArModule",
-      "npm": "@healthflow/fe-language_ar@file:../../openimis-fe-language_ar_js"
+      "npm": "@healthflow/fe-language_ar@https://github.com/HealthFlow-Payer-System/healthflow-fe-language_ar_js#hf-main"
     }
   ]
 }
