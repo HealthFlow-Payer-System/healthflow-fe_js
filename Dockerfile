@@ -47,6 +47,8 @@ RUN npm install -g npm@latest
 RUN npm install -g shelljs yargs
 RUN npm install --legacy-peer-deps --include=dev
 RUN node ./openimis-config-vite.js -c ./openimis.json
+# Avoid concurrent Git dependency prepare scripts exhausting small development builders.
+RUN npm config set foreground-scripts true
 RUN npm install --legacy-peer-deps --include=dev
 RUN npx vite build --mode $MODE
 
